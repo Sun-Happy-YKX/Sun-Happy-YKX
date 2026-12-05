@@ -1,0 +1,1 @@
+[Google Scholar](https://scholar.google.com/citations?user=GDJJRiUAAAAJ) · [Homepage](https://sun-happy-ykx.github.io/yangkaixing.github.io/) · [ORCID](https://orcid.org/0000-0002-3879-7225) · [小红书](https://www.xiaohongshu.com/user/profile/5e26ca8c000000000100476a)
